@@ -7,6 +7,7 @@ export const NODE_SOFTWARE_OPTIONS = [
   { value: 'core_28_1', label: 'Bitcoin Core 28.1 (Default)' },
   { value: 'core_29_2', label: 'Bitcoin Core 29.2' },
   { value: 'knots_29_2', label: 'Bitcoin Knots 29.2' },
+  { value: 'knots_bip110', label: 'Bitcoin Knots 29.3 +BIP-110 (UASF)' },
 ];
 
 /**
